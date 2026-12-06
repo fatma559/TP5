@@ -39,8 +39,4 @@ Ordre de lancement : eureka → config-service → calcul-service (8081, 8083) �
 **3. Même service, profils dev et prod, via la passerelle**
 ![profils](captures/03-profils-dev-prod.png)
 
-## Historique du dépôt de configuration
-```
-<coller ici la sortie de : git log --oneline>
-```
-Archive du dépôt (avec `.git`) : `calculatrice-config-repo.zip`.
+
